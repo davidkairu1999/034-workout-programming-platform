@@ -1,0 +1,405 @@
+{
+  "categories": [
+    {
+      "id": "core",
+      "name": "Core"
+    },
+    {
+      "id": "lower",
+      "name": "Lower body"
+    },
+    {
+      "id": "upper",
+      "name": "Upper body"
+    }
+  ],
+  "exercises": [
+    {
+      "id": "squat",
+      "name": "Back Squat",
+      "category_id": "lower",
+      "category_name": "Lower body",
+      "load_type": "external"
+    },
+    {
+      "id": "row",
+      "name": "Cable Row",
+      "category_id": "upper",
+      "category_name": "Upper body",
+      "load_type": "external"
+    },
+    {
+      "id": "deadbug",
+      "name": "Dead Bug",
+      "category_id": "core",
+      "category_name": "Core",
+      "load_type": "bodyweight"
+    },
+    {
+      "id": "press",
+      "name": "Dumbbell Press",
+      "category_id": "upper",
+      "category_name": "Upper body",
+      "load_type": "external"
+    },
+    {
+      "id": "pushup",
+      "name": "Push-up",
+      "category_id": "upper",
+      "category_name": "Upper body",
+      "load_type": "bodyweight"
+    },
+    {
+      "id": "hinge",
+      "name": "Romanian Deadlift",
+      "category_id": "lower",
+      "category_name": "Lower body",
+      "load_type": "external"
+    }
+  ],
+  "routines": [
+    {
+      "id": "r1",
+      "name": "Foundation A",
+      "description": "Fictional demonstration routine; not a personal prescription.",
+      "revision": 1,
+      "created_at": "2026-12-01T12:00:00+00:00",
+      "updated_at": "2026-12-01T12:00:00+00:00",
+      "entries": [
+        {
+          "exercise_id": "squat",
+          "planned_sets": 3,
+          "planned_reps": 5,
+          "id": "r1e1",
+          "position": 0,
+          "exercise_name": "Back Squat",
+          "category_id": "lower",
+          "category_name": "Lower body",
+          "load_type": "external"
+        },
+        {
+          "exercise_id": "press",
+          "planned_sets": 3,
+          "planned_reps": 8,
+          "id": "r1e2",
+          "position": 1,
+          "exercise_name": "Dumbbell Press",
+          "category_id": "upper",
+          "category_name": "Upper body",
+          "load_type": "external"
+        },
+        {
+          "exercise_id": "pushup",
+          "planned_sets": 2,
+          "planned_reps": 10,
+          "id": "r1e3",
+          "position": 2,
+          "exercise_name": "Push-up",
+          "category_id": "upper",
+          "category_name": "Upper body",
+          "load_type": "bodyweight"
+        }
+      ]
+    },
+    {
+      "id": "r2",
+      "name": "Foundation B",
+      "description": "Fictional demonstration routine; not a personal prescription.",
+      "revision": 1,
+      "created_at": "2026-12-01T12:00:00+00:00",
+      "updated_at": "2026-12-01T12:00:00+00:00",
+      "entries": [
+        {
+          "exercise_id": "hinge",
+          "planned_sets": 3,
+          "planned_reps": 6,
+          "id": "r2e1",
+          "position": 0,
+          "exercise_name": "Romanian Deadlift",
+          "category_id": "lower",
+          "category_name": "Lower body",
+          "load_type": "external"
+        },
+        {
+          "exercise_id": "row",
+          "planned_sets": 3,
+          "planned_reps": 10,
+          "id": "r2e2",
+          "position": 1,
+          "exercise_name": "Cable Row",
+          "category_id": "upper",
+          "category_name": "Upper body",
+          "load_type": "external"
+        },
+        {
+          "exercise_id": "deadbug",
+          "planned_sets": 2,
+          "planned_reps": 8,
+          "id": "r2e3",
+          "position": 2,
+          "exercise_name": "Dead Bug",
+          "category_id": "core",
+          "category_name": "Core",
+          "load_type": "bodyweight"
+        }
+      ]
+    }
+  ],
+  "sessions": [
+    {
+      "id": "s3",
+      "routine_id": "r1",
+      "routine_name": "Foundation A",
+      "routine_revision": 1,
+      "performed_on": "2026-11-28",
+      "notes": "Fictional completed workout.",
+      "created_at": "2026-12-01T12:00:00+00:00",
+      "entry_count": 3,
+      "set_count": 8,
+      "total_reps": 63,
+      "volume_gram_reps": 1465500
+    },
+    {
+      "id": "s2",
+      "routine_id": "r2",
+      "routine_name": "Foundation B",
+      "routine_revision": 1,
+      "performed_on": "2026-11-24",
+      "notes": "Fictional completed workout.",
+      "created_at": "2026-12-01T12:00:00+00:00",
+      "entry_count": 3,
+      "set_count": 8,
+      "total_reps": 64,
+      "volume_gram_reps": 2160000
+    },
+    {
+      "id": "s1",
+      "routine_id": "r1",
+      "routine_name": "Foundation A",
+      "routine_revision": 1,
+      "performed_on": "2026-11-20",
+      "notes": "Fictional completed workout.",
+      "created_at": "2026-12-01T12:00:00+00:00",
+      "entry_count": 3,
+      "set_count": 8,
+      "total_reps": 59,
+      "volume_gram_reps": 1380000
+    }
+  ],
+  "summary": {
+    "session_count": 3,
+    "set_count": 24,
+    "total_reps": 186,
+    "volume_gram_reps": 5005500,
+    "bodyweight_reps": 60,
+    "exercises": [
+      {
+        "session_count": 2,
+        "set_count": 6,
+        "total_reps": 30,
+        "volume_gram_reps": 1837500,
+        "exercise_id": "squat",
+        "exercise_name": "Back Squat",
+        "load_type": "external"
+      },
+      {
+        "session_count": 1,
+        "set_count": 3,
+        "total_reps": 30,
+        "volume_gram_reps": 900000,
+        "exercise_id": "row",
+        "exercise_name": "Cable Row",
+        "load_type": "external"
+      },
+      {
+        "session_count": 1,
+        "set_count": 2,
+        "total_reps": 16,
+        "volume_gram_reps": 0,
+        "exercise_id": "deadbug",
+        "exercise_name": "Dead Bug",
+        "load_type": "bodyweight"
+      },
+      {
+        "session_count": 2,
+        "set_count": 6,
+        "total_reps": 48,
+        "volume_gram_reps": 1008000,
+        "exercise_id": "press",
+        "exercise_name": "Dumbbell Press",
+        "load_type": "external"
+      },
+      {
+        "session_count": 2,
+        "set_count": 4,
+        "total_reps": 44,
+        "volume_gram_reps": 0,
+        "exercise_id": "pushup",
+        "exercise_name": "Push-up",
+        "load_type": "bodyweight"
+      },
+      {
+        "session_count": 1,
+        "set_count": 3,
+        "total_reps": 18,
+        "volume_gram_reps": 1260000,
+        "exercise_id": "hinge",
+        "exercise_name": "Romanian Deadlift",
+        "load_type": "external"
+      }
+    ]
+  },
+  "progress": {
+    "session_count": 2,
+    "set_count": 6,
+    "total_reps": 30,
+    "volume_gram_reps": 1837500,
+    "exercise": {
+      "id": "squat",
+      "name": "Back Squat",
+      "category_id": "lower",
+      "category_name": "Lower body",
+      "load_type": "external"
+    },
+    "points": [
+      {
+        "session_id": "s1",
+        "performed_on": "2026-11-20",
+        "set_count": 3,
+        "total_reps": 15,
+        "volume_gram_reps": 900000,
+        "max_load_grams": 60000
+      },
+      {
+        "session_id": "s3",
+        "performed_on": "2026-11-28",
+        "set_count": 3,
+        "total_reps": 15,
+        "volume_gram_reps": 937500,
+        "max_load_grams": 62500
+      }
+    ]
+  },
+  "session": {
+    "id": "s1",
+    "routine_id": "r1",
+    "routine_name": "Foundation A",
+    "routine_revision": 1,
+    "performed_on": "2026-11-20",
+    "notes": "Fictional completed workout.",
+    "created_at": "2026-12-01T12:00:00+00:00",
+    "entry_count": 3,
+    "set_count": 8,
+    "total_reps": 59,
+    "volume_gram_reps": 1380000,
+    "entries": [
+      {
+        "id": "s1e1",
+        "position": 0,
+        "routine_entry_id": "r1e1",
+        "exercise_id": "squat",
+        "exercise_name": "Back Squat",
+        "category_id": "lower",
+        "category_name": "Lower body",
+        "load_type": "external",
+        "planned_sets": 3,
+        "planned_reps": 5,
+        "set_count": 3,
+        "total_reps": 15,
+        "volume_gram_reps": 900000,
+        "sets": [
+          {
+            "reps": 5,
+            "load_grams": 60000,
+            "id": "s1e1s1",
+            "position": 0,
+            "volume_gram_reps": 300000
+          },
+          {
+            "reps": 5,
+            "load_grams": 60000,
+            "id": "s1e1s2",
+            "position": 1,
+            "volume_gram_reps": 300000
+          },
+          {
+            "reps": 5,
+            "load_grams": 60000,
+            "id": "s1e1s3",
+            "position": 2,
+            "volume_gram_reps": 300000
+          }
+        ]
+      },
+      {
+        "id": "s1e2",
+        "position": 1,
+        "routine_entry_id": "r1e2",
+        "exercise_id": "press",
+        "exercise_name": "Dumbbell Press",
+        "category_id": "upper",
+        "category_name": "Upper body",
+        "load_type": "external",
+        "planned_sets": 3,
+        "planned_reps": 8,
+        "set_count": 3,
+        "total_reps": 24,
+        "volume_gram_reps": 480000,
+        "sets": [
+          {
+            "reps": 8,
+            "load_grams": 20000,
+            "id": "s1e2s1",
+            "position": 0,
+            "volume_gram_reps": 160000
+          },
+          {
+            "reps": 8,
+            "load_grams": 20000,
+            "id": "s1e2s2",
+            "position": 1,
+            "volume_gram_reps": 160000
+          },
+          {
+            "reps": 8,
+            "load_grams": 20000,
+            "id": "s1e2s3",
+            "position": 2,
+            "volume_gram_reps": 160000
+          }
+        ]
+      },
+      {
+        "id": "s1e3",
+        "position": 2,
+        "routine_entry_id": "r1e3",
+        "exercise_id": "pushup",
+        "exercise_name": "Push-up",
+        "category_id": "upper",
+        "category_name": "Upper body",
+        "load_type": "bodyweight",
+        "planned_sets": 2,
+        "planned_reps": 10,
+        "set_count": 2,
+        "total_reps": 20,
+        "volume_gram_reps": 0,
+        "sets": [
+          {
+            "reps": 10,
+            "load_grams": 0,
+            "id": "s1e3s1",
+            "position": 0,
+            "volume_gram_reps": 0
+          },
+          {
+            "reps": 10,
+            "load_grams": 0,
+            "id": "s1e3s2",
+            "position": 1,
+            "volume_gram_reps": 0
+          }
+        ]
+      }
+    ]
+  }
+}
