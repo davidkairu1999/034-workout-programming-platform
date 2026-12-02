@@ -22,7 +22,7 @@ Open `http://127.0.0.1:8034`. The default interval is November 1 inclusive to De
 6. Open the saved details, reload, and inspect history. Edit the routine's name/order/planned quantities; reopen the old workout to verify its snapshot is unchanged.
 7. Use fictional data only. Routine duplication remains an independent unimplemented exercise.
 
-The eight-test production browser suite passed these workflows against the real API/database, including exact units, duplicate exercise aggregation, history unchanged by routine edits, validation, request recovery and three responsive widths. The separate installed-wheel check also proved persistence after a process restart. See [verification](verification.md) for measured scope. Source publication and matching CI verification remain pending.
+The eight-test production browser suite passed these workflows against the real API/database, including exact units, duplicate exercise aggregation, history unchanged by routine edits, validation, request recovery and three responsive widths. The separate installed-wheel check also proved persistence after a process restart. See [verification](verification.md) for measured scope. The application is **Implemented**, with source publication and matching CI verified in the [release checkpoint](release.md). At that application-release checkpoint, portfolio/index integration was pending and tracked separately in the consolidated batch report; personal learning remains pending.
 
 ## Screenshots
 

@@ -4,14 +4,14 @@ Date: **2026-12-02**. Level 4 — Full-Stack Engineering. Product label: **Tempo
 
 ## Delivery status
 
-**PARTIAL — implementation and all local verification passed; source publication and matching CI verification pending.** Personal learning remains pending. The project is not Completed.
+**Implemented — PASS for implementation, local verification and source publication with matching CI.** Personal learning remains pending. The project is not Completed.
 
 | Release evidence | State |
 | --- | --- |
-| Intended repository | `davidkairu1999/034-workout-programming-platform`; publication pending |
-| Verified application commit | Pending |
-| Matching successful workflow | Pending |
-| Portfolio/index integration | Pending; tracked separately in the consolidated batch report |
+| Public repository | [davidkairu1999/034-workout-programming-platform](https://github.com/davidkairu1999/034-workout-programming-platform) |
+| Verified application commit | [`3d4bfe26c936644d1961eabddc620fa5e26735c7`](https://github.com/davidkairu1999/034-workout-programming-platform/commit/3d4bfe26c936644d1961eabddc620fa5e26735c7) |
+| Matching successful workflow | [Full-stack verification — run 46955795746](https://github.com/davidkairu1999/034-workout-programming-platform/actions/runs/46955795746) |
+| Portfolio/index integration | At this application-release checkpoint: pending; tracked separately in the consolidated batch report |
 | Documentation review / walkthrough / independent change | Pending |
 
 ## Implementation and architecture
@@ -31,7 +31,7 @@ Integer grams make load conversion and gram-repetition aggregation exact. Bodywe
 | Frontend quality/build/audit | `npm ci`, ESLint, strict TypeScript and production build passed; zero known npm vulnerabilities |
 | Actual browser workflows | Eight passed in 8.7 seconds against actual HTTP/SQLite: ordered routines, exact logged sets, immutable history, filters, chart/table/API agreement, duplicate aggregation, stale revisions and recovery |
 | Responsive/accessibility/screenshots | 375/768/1440px passed keyboard, zero axe violations, no document overflow or page errors; all three actual screenshots visually reviewed |
-| Published source and matching CI | Pending |
+| Published source and matching CI | Passed at the verified application commit; all 56 remote file blobs matched, clean synchronized tree, successful CI logs confirm 94 backend / 42 frontend / eight browser tests and audits/package checks |
 
 No unexecuted check is claimed as passing. See [verification](verification.md) for evidence and [demonstration](demo.md) for reproducible workflows and actual screenshots. Captures show pristine seeded records before append-only browser mutations. Independent source review covered transaction/revision boundaries, exact-unit forms, repeated exercise aggregation and snapshot isolation; it is not a security certification.
 
@@ -50,4 +50,6 @@ No unexecuted check is claimed as passing. See [verification](verification.md) f
 
 The independent challenge is **routine duplication preserving order while allocating new identifiers**, including API, frontend controls and tests. It remains unimplemented. Personal documentation review, walkthrough and independent change remain pending.
 
-Draft résumé evidence, supported by local verification: **Built a React/TypeScript and FastAPI workout platform with ordered SQLite routine templates, immutable session snapshots, revision conflict handling and exact integer-load analytics; verified it with 94 backend, 42 frontend and eight full-stack browser tests across three responsive widths.** Source release evidence is pending. Do not infer independently completed learning from the delivered implementation.
+Résumé evidence, supported by verified implementation and publication: **Built and published a React/TypeScript and FastAPI workout platform with ordered SQLite routine templates, immutable session snapshots, revision conflict handling and exact integer-load analytics; verified it with 94 backend, 42 frontend and eight full-stack browser tests across three responsive widths and successful CI.** Do not infer independently completed learning from the delivered implementation.
+
+The [release checkpoint](release.md) records the immutable application revision. The final documentation-checkpoint SHA and subsequent shared integration evidence belong in the consolidated batch report after their own verification.
